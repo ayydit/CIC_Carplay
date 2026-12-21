@@ -1,0 +1,10 @@
+Install menu 2026.12.16
+/HBpersistence/copie_scr.sh[31]: date: not found
+ON_STICK cpl
+ON_CIC
+MENU_STARTED pid 360503
+LOGS_DONE files 0, errors 0
+CHOICE cpl
+CARPLAY_EXIT 0
+INSTALLED_REBOOTING
+SYSREBOOT in 3 s

@@ -1,0 +1,69 @@
+CarPlay installer 2026.12.16
+LOGS_SKIPPED (the install menu copied them)
+INSTALLED /mnt/hbdebug/cpl/cicaalive
+INSTALLED /mnt/hbdebug/cpl/dspload
+IMAGE 2356132-20100420 (2356132 bytes)
+IMAGE 2356132-20100420 (2356132 bytes)
+IMAGE 2356132-20100420 (2356132 bytes)
+IMAGE 2356132-20100420 (2356132 bytes)
+DSP_BLOB_FILE /fs/usb0/CPL/h264blob.bin
+BLOB /fs/usb0/CPL/h264blob.bin addr 0x819f30e0 len 1102112 version 2 fnv 0xc64bf9a6
+INSTALLED /mnt/hbdebug/cpl/h264blob.bin
+BLOB /mnt/hbdebug/cpl/h264blob.bin addr 0x819f30e0 len 1102112 version 2 fnv 0xc64bf9a6
+PATCH image 2356132-20100420
+PATCH hook 0: call 0x81eed4d4 -> 0x81b00000 (file 0x6d208)
+PATCH hook 1: call 0x81eed594 -> 0x81b00100 (file 0x6d2c8)
+PATCH blob 0x819f30e0 len 1102112: 16 table words, record at file 0x23f3a0
+PATCH_OK /tmp/cpl_dsp.bin
+INSTALLED /mnt/hbdebug/cpl/dvd_dm642_cpl.bin
+INSTALLED /mnt/hbdebug/cpl/libcicplay.so
+INSTALLED /mnt/hbdebug/cpl/auxsrc
+INSTALLED /mnt/hbdebug/cpl/mfi/certificate.p7b
+INSTALLED /mnt/hbdebug/cpl/mfi/identity.pk8
+INSTALLED /mnt/hbdebug/cpl/fw/rtl8821c_config.bin
+INSTALLED /mnt/hbdebug/cpl/fw/rtl8821c_fw.bin
+INSTALLED /mnt/hbdebug/cpl/fw/rtw8821c_fw.bin
+INSTALLED /mnt/hbdebug/cpl/icons/icon_104.png
+ICON_SET icon_104.png
+INSTALLED /mnt/hbdebug/cpl/icons/icon_156.png
+ICON_SET icon_156.png
+INSTALLED /mnt/hbdebug/cpl/icons/icon_256.png
+ICON_SET icon_256.png
+INSTALLED /mnt/hbdebug/cpl/logs.on
+SWITCH_SET logs.on
+INSTALLED /mnt/hbdebug/cpl/name.txt
+SWITCH_SET name.txt
+INSTALLED /mnt/hbdebug/cpl/drive.txt
+SWITCH_SET drive.txt
+INSTALLED /mnt/hbdebug/cpl/buttons.txt
+SWITCH_SET buttons.txt
+INSTALLED /mnt/hbdebug/cpl/maxfps.txt
+SWITCH_SET maxfps.txt
+CPL_PLUGIN_INSTALLED
+
+/mnt/EFS_RO/Hmi/data/ro/Plugins/CPL:
+total 46
+-r-xr-xr-x  1 root      0               519 Dec 19 14:35 CPPlugin.manifest
+-r-xr-xr-x  1 root      0             20196 Dec 19 14:35 CPPlugin.so
+-r-xr-xr-x  1 root      0              1605 Dec 19 14:35 CPPlugin.xml
+
+/mnt/hbdebug/cpl:
+total 13665
+drwxr-xr-x  5 root      0              1024 Dec 20 22:28 .
+drwxrwxr-x  6 root      0              1024 Dec 20 22:28 ..
+-rwxr-xr-x  1 root      0             14908 Dec 19 14:35 auxsrc
+-rw-r--r--  1 root      0              3490 Dec 19 12:37 buttons.txt
+-rwxr-xr-x  1 root      0             54248 Dec 19 14:35 cicaalive
+-rw-r--r--  1 root      0                 2 Dec 14 18:28 drive.txt
+-rwxr-xr-x  1 root      0             14828 Dec 19 14:35 dspload
+-rw-r--r--  1 root      0           3458252 Dec 20 22:28 dvd_dm642_cpl.bin
+drwxr-xr-x  2 root      0              1024 Dec 20 22:28 fw
+-rw-r--r--  1 root      0           1102132 Dec 19 14:35 h264blob.bin
+drwxr-xr-x  2 root      0              1024 Dec 20 22:28 icons
+-rw-r--r--  1 root      0           2340284 Dec 19 14:35 libcicplay.so
+-rw-r--r--  1 root      0                 2 Dec 14 18:28 logs.on
+-rw-r--r--  1 root      0                 3 Dec 18 12:37 maxfps.txt
+drwxr-xr-x  2 root      0              1024 Dec 20 22:28 mfi
+-rw-r--r--  1 root      0                 4 Dec 14 18:28 name.txt
+CICINFO_WRITTEN
+INSTALLED_REBOOT_DEFERRED (the install menu reboots)

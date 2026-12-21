@@ -1,0 +1,9 @@
+total 1525
+drwxrwxr-x  3 root      0              1024 Jan 01  1970 .
+drwxrwxr-x  6 root      0              1024 Dec 20 22:11 ..
+-rw-r--r--  1 root      0            331776 Jan 01  1970 CicHighEceUsaRoot.1.core
+-rw-r--r--  1 root      0            335872 Apr 25  2025 CicHighEceUsaRoot.2.core
+-rw-rw-rw-  1 root      0              2587 Jan 01  1970 CicHighEceUsaSecond.ass
+-rw-r--r--  1 root      0            106496 Jan 01  1970 HmiMain.core
+drwxrwxr-x  2 root      0              1024 Sep 20  2007 archive
+-rw-rw-rw-  1 root      0                 2 Apr 25  2025 core.counter
