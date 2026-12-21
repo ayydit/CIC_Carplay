@@ -1,50 +1,84 @@
-# BMW E9x · CIC CarPlay & BimmerCode
+# BMW CIC · CarPlay
 
-![BMW E9x](https://img.shields.io/badge/BMW-E9x-1769aa) ![CIC](https://img.shields.io/badge/iDrive-CIC-222222) ![Status](https://img.shields.io/badge/compatibility-unverified-orange)
+<p align="center">
+  <img src="https://img.shields.io/badge/BMW-E9x-1769aa" alt="BMW E9x" />
+  <img src="https://img.shields.io/badge/iDrive-CIC_HIGH-222222" alt="CIC High" />
+  <img src="https://img.shields.io/badge/compatibility-verify_first-orange" alt="Verify compatibility" />
+</p>
 
-A reference for the supplied CIC CarPlay package and the separate BimmerCode app on E90, E91, E92 and E93 vehicles.
+A reference for the CIC CarPlay package, BimmerCode preparation and wired pairing. This is an independent project. Compatibility depends on the exact head unit and software build.
 
-## 1 · Check your equipment
+## Contents
 
-- Confirm the head unit is CIC and record its hardware and software identification.
-- Keep the original package and vehicle information available for a BMW infotainment specialist.
-- For BimmerCode, check the [E9x support list](https://bimmercode.app/vehicles/e90/) and [supported adapters](https://bimmercode.app/adapters/).
+- [Compatibility](#compatibility)
+- [Equipment](#equipment)
+- [Preparation](#preparation)
+- [Pair your iPhone](#pair-your-iphone)
+- [Checks and troubleshooting](#checks-and-troubleshooting)
+- [Sources](#sources)
 
-## 2 · Understand the supplied files
+## Compatibility
 
-The local CIC_Carplay package includes the following files. They are not currently included in this GitHub repository.
-
-| File or folder | Purpose |
+| Vehicle or unit | Evidence and limitations |
 | --- | --- |
-| INSTALL.TXT | Install-menu output |
-| CPLINSTALL.TXT | CarPlay installer output |
-| CICINFO.TXT | Head-unit information |
-| VERSION | Package version |
-| CPL, CPLSET, INSTMENU | Installer assets and settings |
-| CPLOGS, ICONS, MFI | Logs and supporting assets |
-| copie_scr.sh | Shell script |
-| LICENSE, NOTICE and license Markdown files | Licensing and attribution |
+| E90 / E91 / E92 / E93 | E9x target. A CIC High E93 has a positive community report; E90 and E92 reports include failures. E91 compatibility remains unverified here. |
+| E87 / E88 | Individual CIC High success reports. |
+| E89 Z4 | Individual CIC C1A success reports. |
+| E60 / E61 / E70 | Mixed reports, including audio and display problems. |
+| F10 / F11 / F20 / F25 / F30 / F07 | Individual reports with varying limitations. |
+| CIC Business / MID, CCC, NBT, NBT EVO | Outside the reported CIC High target. Do not assume compatibility. |
 
-The logs show one recorded installation. They do not establish compatibility with every CIC. The package modifies internal firmware and can render an incompatible unit unusable. Have a qualified specialist verify compatibility and recovery options before installation. Firmware patching instructions are outside the scope of this guide.
+These are community reports for related releases. They do not certify the local package or every vehicle in a model range. Have a specialist verify the exact build and recovery options. See the [community compatibility survey](https://github.com/dommett/bmw-cic-carplay/blob/main/docs/COMPATIBILITY.md).
 
-## 3 · Connect BimmerCode
+## Equipment
 
-BimmerCode is a separate mobile app for supported vehicle settings. It does not install this CarPlay package.
+- The original CIC_Carplay package and vehicle identification details.
+- A USB drive for the package and a separate USB data cable with Lightning or USB-C at the phone end for wired pairing.
+- A compatible OBD adapter if using BimmerCode.
 
-1. Check the [official quick start](https://bimmercode.app/manual/) for your adapter and phone.
-2. Park, apply the parking brake, switch on the ignition with the engine off and turn off electrical consumers.
-3. Connect the supported OBD adapter and follow the app's connection instructions.
-4. Review available control units and options. Save the original settings before making changes.
-5. Follow the app's instructions for any supported setting you choose to change.
+### BimmerCode adapters
 
-BimmerCode requires the head unit to be in its original state for head-unit coding. Its documentation says third-party CarPlay modifications can prevent access. Consult BimmerCode support before attempting head-unit coding with this package installed.
+The official [adapter selector](https://bimmercode.app/adapters/) is the authoritative list. For E-series, the listed options include the following, subject to phone and vehicle compatibility.
 
-## 4 · Verify after professional installation
+| Connection | Examples |
+| --- | --- |
+| Bluetooth | OBDLink CX, MX+, LX, UniCarScan UCSI-2100, vLinker BM / BM+ / MC / MC+, Veepeak OBDCheck BLE / BLE+, NEXAS NexLink |
+| Wi-Fi | vLinker BM / MC, MHD Wi-Fi, MHD Universal Wi-Fi, THOR Wi-Fi |
+| USB cable | OBDLink SX / EX, DCAN USB |
 
-While parked, check the original iDrive menu, CarPlay audio, microphone, controller and parking display. Stop if the head unit behaves unexpectedly.
+Check the selector for platform restrictions. ENET adapters listed for F/G/I series are not E-series recommendations.
 
-## References
+## Preparation
 
-- [User reference video — FREE CarPlay on Any BMW iDrive (CIC)](https://www.youtube.com/watch?v=6_heBucvNBc)
+1. Park the vehicle, engage the parking brake and ensure stable vehicle power.
+2. Check the CIC model and software identification with a qualified specialist before modifying the head unit.
+3. Review the package version and installation logs. The local files include INSTALL.TXT, CPLINSTALL.TXT, CICINFO.TXT, VERSION and the CPL, CPLSET, INSTMENU, CPLOGS, ICONS and MFI folders.
+4. For ordinary BimmerCode use, follow the [official quick start](https://bimmercode.app/manual/). Save your original settings before changing supported options.
+
+**Important** — This package modifies internal firmware. This guide does not provide firmware installation or expert-mode activation instructions. BimmerCode also states that head-unit coding requires the original state and may be unavailable after third-party CarPlay changes. Consult its support team about compatibility.
+
+## Pair your iPhone
+
+After a qualified installer has confirmed a successful installation:
+
+1. With the installation drive removed, connect the iPhone to the glovebox USB port using a data-capable USB-A to Lightning or USB-A to USB-C cable.
+2. Open the CarPlay entry under Multimedia and select Connect if shown.
+3. Accept any CarPlay prompts on the iPhone while parked.
+4. Allow time for the first connection. The owner reports roughly 2–4 minutes, which may vary.
+
+## Checks and troubleshooting
+
+- [ ] CarPlay appears and reconnects after a normal restart.
+- [ ] Music, calls and microphone work.
+- [ ] iDrive and steering-wheel controls respond.
+- [ ] Factory menus and parking display remain available.
+
+If pairing fails, check the data cable and phone prompts. If the menu is missing or the CIC behaves abnormally, stop and consult the installer before making further changes.
+
+## Sources
+
+- [Reference video](https://www.youtube.com/watch?v=6_heBucvNBc)
+- [BimmerCode E9x options](https://bimmercode.app/vehicles/e90/)
 - [BimmerCode quick start](https://bimmercode.app/manual/)
-- [BimmerCode E9x supported options](https://bimmercode.app/vehicles/e90/)
+- [BimmerCode supported adapters](https://bimmercode.app/adapters/)
+- [Community compatibility survey](https://github.com/dommett/bmw-cic-carplay/blob/main/docs/COMPATIBILITY.md)
