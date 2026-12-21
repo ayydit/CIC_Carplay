@@ -1,0 +1,228 @@
+=== instmenu cpl
+display 1280x480
+sid 65: 1280x480 fmt 1420 stride 5120
+sid 69: 1280x480 fmt 1420 stride 5120
+UpdateVfb 0, ShowDisplayables 0
+support: codingtool: codingtool set  gHMI fREMOTE_HMI vAKTIV # 0x1 
+support: CIC Supported
+HmiMain pid 12322, executable at 0x08040000
+build: CarPlay's HmiMain profile B1009-500-1019C (US E9x, Build 91)
+CCS: controller vtable 0x08ebb7dc, gate +0xb0, proxy +0x30, turn member +0x754, push member +0x7e8
+EC: controller vtable 0x08ebb544, gate +0x2c, proxy +0x30, turn member +0x7c8, push member +0x748
+searched 32243712 bytes in 85 mappings, 0 not readable
+controller 0 (EC) at 0x0924d27c, proxy 0x095ac358, gate 3, knob -32768, push 3
+controller 1 (CCS) at 0x0924d438, proxy 0x09ddf0c0, gate 3, knob 32767, push 0
+  1: turn from 31 to 31 handle 255 pos 65535 ack 3 group 63 over 3; button from 31 to 31 handle 255 state 15 tilt 15 group 63 mask 255
+  1: range start 32767, positions 0
+controller 0: muted
+controller 1: muted
+2 knob changes before the menu was shown: not used
+controller 0: knob -32768, push 3
+controller 1: knob 32767, push 0
+  1: turn from 31 to 31 handle 255 pos 65535 ack 3 group 63 over 3; button from 31 to 31 handle 255 state 15 tilt 15 group 63 mask 255
+logs: state 2, files 0
+controller 1: knob 32767, push 1: pressed
+  1: turn from 31 to 31 handle 255 pos 65535 ack 3 group 63 over 3; button from 1 to 29 handle 188 state 1 tilt 0 group 30 mask 1
+chosen: Install CarPlay
+choice: cpl
+progress:  0 Starting
+progress: CARPLAY 5 SAVING LOGS
+progress: CARPLAY 15 PATCHING DSP
+progress: CARPLAY 50 COPYING FILES
+progress: CARPLAY 70 SETTINGS
+progress: CARPLAY 80 INSTALLING PLUGIN
+progress: CARPLAY 95 READING CIC INFO
+progress: CARPLAY 100 CARPLAY INSTALLED
+progress:  100 DONE - RESTARTING CIC
+=== instmenu cpl
+display 1280x480
+sid 190: 1280x480 fmt 1420 stride 5120
+sid 189: 1280x480 fmt 1420 stride 5120
+UpdateVfb 0, ShowDisplayables 0
+support: codingtool: codingtool set  gHMI fREMOTE_HMI vNICHT_AKTIV # 0x0 
+support: CIC Unsupported
+HmiMain pid 53293, executable at 0x08040000
+build: CarPlay's HmiMain profile B1009-500-1019C (US E9x, Build 91)
+CCS: controller vtable 0x08ebb7dc, gate +0xb0, proxy +0x30, turn member +0x754, push member +0x7e8
+EC: controller vtable 0x08ebb544, gate +0x2c, proxy +0x30, turn member +0x7c8, push member +0x748
+searched 34766848 bytes in 83 mappings, 0 not readable
+controller 0 (EC) at 0x092322c4, proxy 0x09de0fd8, gate 3, knob -32768, push 3
+controller 1 (CCS) at 0x09232480, proxy 0x09dcba48, gate 3, knob -32763, push 0
+  1: turn from 1 to 29 handle 72 pos 32773 ack 3 group 30 over 0; button from 31 to 31 handle 255 state 15 tilt 15 group 63 mask 255
+  1: range start 32767, positions 0
+controller 0: muted
+controller 1: muted
+2 knob changes before the menu was shown: not used
+controller 0: knob -32768, push 3
+controller 1: knob -32763, push 0
+  1: turn from 1 to 29 handle 72 pos 32773 ack 3 group 30 over 0; button from 31 to 31 handle 255 state 15 tilt 15 group 63 mask 255
+logs: state 2, files 0
+controller 1: knob -32763, push 1: pressed
+  1: turn from 1 to 29 handle 72 pos 32773 ack 3 group 30 over 0; button from 1 to 29 handle 88 state 1 tilt 0 group 30 mask 1
+chosen: Install CarPlay
+choice: cpl
+progress:  0 Starting
+progress: CARPLAY 0 
+progress: CARPLAY 5 SAVING LOGS
+progress: CARPLAY 15 PATCHING DSP
+progress: CARPLAY 50 COPYING FILES
+progress: CARPLAY 70 SETTINGS
+progress: CARPLAY 80 INSTALLING PLUGIN
+progress: CARPLAY 95 READING CIC INFO
+progress: CARPLAY 100 CARPLAY INSTALLED
+progress:  100 DONE - RESTARTING CIC
+=== instmenu cpl
+display 1280x480
+sid 275: 1280x480 fmt 1420 stride 5120
+sid 274: 1280x480 fmt 1420 stride 5120
+UpdateVfb 0, ShowDisplayables 0
+support: codingtool: codingtool set  gHMI fREMOTE_HMI vNICHT_AKTIV # 0x0 
+support: CIC Unsupported
+HmiMain pid 86049, executable at 0x08040000
+build: CarPlay's HmiMain profile B1009-500-1019C (US E9x, Build 91)
+CCS: controller vtable 0x08ebb7dc, gate +0xb0, proxy +0x30, turn member +0x754, push member +0x7e8
+EC: controller vtable 0x08ebb544, gate +0x2c, proxy +0x30, turn member +0x7c8, push member +0x748
+searched 35094528 bytes in 86 mappings, 0 not readable
+controller 0 (EC) at 0x0924647c, proxy 0x09dd3390, gate 3, knob -32768, push 3
+controller 1 (CCS) at 0x09246638, proxy 0x09dd59c8, gate 3, knob -32765, push 0
+  1: turn from 1 to 29 handle 190 pos 32771 ack 3 group 30 over 0; button from 1 to 29 handle 182 state 0 tilt 0 group 29 mask 0
+  1: range start 32767, positions 0
+controller 0: muted
+controller 1: muted
+2 knob changes before the menu was shown: not used
+controller 0: knob -32768, push 3
+controller 1: knob -32765, push 0
+  1: turn from 1 to 29 handle 190 pos 32771 ack 3 group 30 over 0; button from 1 to 29 handle 182 state 0 tilt 0 group 29 mask 0
+logs: state 1, files 0
+logs: state 2, files 0
+controller 1: knob -32768, push 0
+  1: turn from 1 to 29 handle 206 pos 32768 ack 3 group 30 over 0; button from 1 to 29 handle 182 state 0 tilt 0 group 29 mask 0
+controller 1: knob -32767, push 0: moved
+  1: turn from 1 to 29 handle 207 pos 32769 ack 3 group 30 over 0; button from 1 to 29 handle 182 state 0 tilt 0 group 29 mask 0
+controller 1: knob -32766, push 0: moved
+  1: turn from 1 to 29 handle 208 pos 32770 ack 3 group 30 over 0; button from 1 to 29 handle 182 state 0 tilt 0 group 29 mask 0
+controller 1: knob -32766, push 1: pressed
+  1: turn from 1 to 29 handle 208 pos 32770 ack 3 group 30 over 0; button from 1 to 29 handle 210 state 1 tilt 0 group 30 mask 1
+chosen: Config
+controller 0: knob -32768, push 3
+controller 1: knob -32766, push 1
+  1: turn from 1 to 29 handle 208 pos 32770 ack 3 group 30 over 0; button from 1 to 29 handle 210 state 1 tilt 0 group 30 mask 1
+controller 1: knob -32766, push 0
+  1: turn from 1 to 29 handle 208 pos 32770 ack 3 group 30 over 0; button from 1 to 29 handle 211 state 0 tilt 0 group 30 mask 1
+controller 1: knob -32765, push 0: moved
+  1: turn from 1 to 29 handle 212 pos 32771 ack 3 group 30 over 0; button from 1 to 29 handle 211 state 0 tilt 0 group 30 mask 1
+controller 1: knob -32764, push 0: moved
+  1: turn from 1 to 29 handle 213 pos 32772 ack 3 group 30 over 0; button from 1 to 29 handle 211 state 0 tilt 0 group 30 mask 1
+controller 1: knob -32763, push 0: moved
+  1: turn from 1 to 29 handle 215 pos 32773 ack 3 group 30 over 0; button from 1 to 29 handle 211 state 0 tilt 0 group 30 mask 1
+controller 1: knob -32762, push 0: moved
+  1: turn from 1 to 29 handle 217 pos 32774 ack 3 group 30 over 0; button from 1 to 29 handle 211 state 0 tilt 0 group 30 mask 1
+controller 1: knob -32762, push 1: pressed
+  1: turn from 1 to 29 handle 217 pos 32774 ack 3 group 30 over 0; button from 1 to 29 handle 218 state 1 tilt 0 group 30 mask 1
+chosen: Back
+controller 0: knob -32768, push 3
+controller 1: knob -32762, push 1
+  1: turn from 1 to 29 handle 217 pos 32774 ack 3 group 30 over 0; button from 1 to 29 handle 218 state 1 tilt 0 group 30 mask 1
+controller 1: knob -32762, push 0
+  1: turn from 1 to 29 handle 217 pos 32774 ack 3 group 30 over 0; button from 1 to 29 handle 219 state 0 tilt 0 group 30 mask 1
+controller 1: knob -32762, push 1: pressed
+  1: turn from 1 to 29 handle 217 pos 32774 ack 3 group 30 over 0; button from 1 to 29 handle 220 state 1 tilt 0 group 30 mask 1
+chosen: Update CarPlay
+choice: cpl
+progress:  0 Starting
+progress: CARPLAY 2 STARTING
+progress: CARPLAY 15 PATCHING DSP
+progress: CARPLAY 50 COPYING FILES
+progress: CARPLAY 70 SETTINGS
+progress: CARPLAY 80 INSTALLING PLUGIN
+progress: CARPLAY 95 READING CIC INFO
+progress: CARPLAY 100 CARPLAY UP TO DATE
+knob given back to HmiMain at 0x0924647c (gate 3): ok
+knob given back to HmiMain at 0x09246638 (gate 3): ok
+screen back to the HMI: 0
+exit 0
+=== instmenu restore
+restore: no state file, nothing to give back
+=== instmenu cpl
+display 1280x480
+sid 230: 1280x480 fmt 1420 stride 5120
+sid 229: 1280x480 fmt 1420 stride 5120
+UpdateVfb 0, ShowDisplayables 0
+support: codingtool: codingtool set  gHMI fREMOTE_HMI vNICHT_AKTIV # 0x0 
+support: CIC Unsupported
+HmiMain pid 57392, executable at 0x08040000
+build: CarPlay's HmiMain profile B1009-500-1019C (US E9x, Build 91)
+CCS: controller vtable 0x08ebb7dc, gate +0xb0, proxy +0x30, turn member +0x754, push member +0x7e8
+EC: controller vtable 0x08ebb544, gate +0x2c, proxy +0x30, turn member +0x7c8, push member +0x748
+searched 34373632 bytes in 84 mappings, 0 not readable
+controller 0 (EC) at 0x09244244, proxy 0x09de8c50, gate 3, knob -32768, push 3
+controller 1 (CCS) at 0x09244400, proxy 0x09dd3a48, gate 3, knob 32767, push 0
+  1: turn from 31 to 31 handle 255 pos 65535 ack 3 group 63 over 3; button from 1 to 29 handle 127 state 0 tilt 0 group 29 mask 0
+  1: range start 32767, positions 0
+controller 0: muted
+controller 1: muted
+2 knob changes before the menu was shown: not used
+controller 0: knob -32768, push 3
+controller 1: knob 32767, push 0
+  1: turn from 31 to 31 handle 255 pos 65535 ack 3 group 63 over 3; button from 1 to 29 handle 127 state 0 tilt 0 group 29 mask 0
+logs: state 1, files 0
+controller 1: knob 32766, push 0
+  1: turn from 1 to 29 handle 145 pos 32766 ack 3 group 30 over 0; button from 1 to 29 handle 127 state 0 tilt 0 group 29 mask 0
+controller 1: knob 32767, push 0: moved
+  1: turn from 1 to 29 handle 146 pos 32767 ack 3 group 30 over 0; button from 1 to 29 handle 127 state 0 tilt 0 group 29 mask 0
+logs: state 2, files 0
+controller 1: knob 32767, push 1: pressed
+  1: turn from 1 to 29 handle 146 pos 32767 ack 3 group 30 over 0; button from 1 to 29 handle 147 state 1 tilt 0 group 30 mask 1
+chosen: Uninstall CarPlay
+controller 0: knob -32768, push 3
+controller 1: knob 32767, push 1
+  1: turn from 1 to 29 handle 146 pos 32767 ack 3 group 30 over 0; button from 1 to 29 handle 147 state 1 tilt 0 group 30 mask 1
+controller 1: knob 32767, push 0
+  1: turn from 1 to 29 handle 146 pos 32767 ack 3 group 30 over 0; button from 1 to 29 handle 148 state 0 tilt 0 group 30 mask 1
+controller 1: knob -32768, push 0: moved
+  1: turn from 1 to 29 handle 150 pos 32768 ack 3 group 30 over 0; button from 1 to 29 handle 148 state 0 tilt 0 group 30 mask 1
+controller 1: knob -32768, push 1: pressed
+  1: turn from 1 to 29 handle 150 pos 32768 ack 3 group 30 over 0; button from 1 to 29 handle 151 state 1 tilt 0 group 30 mask 1
+chosen: Uninstall
+choice: uncpl
+progress:  0 Starting
+progress: CARPLAY 20 REMOVING PLUGIN
+progress: CARPLAY 60 REMOVING FILES
+progress:  100 DONE - RESTARTING CIC
+=== instmenu cpl
+display 1280x480
+sid 236: 1280x480 fmt 1420 stride 5120
+sid 235: 1280x480 fmt 1420 stride 5120
+UpdateVfb 0, ShowDisplayables 0
+support: codingtool: codingtool set  gHMI fREMOTE_HMI vNICHT_AKTIV # 0x0 
+support: CIC Unsupported
+HmiMain pid 41006, executable at 0x08040000
+build: CarPlay's HmiMain profile B1009-500-1019C (US E9x, Build 91)
+CCS: controller vtable 0x08ebb7dc, gate +0xb0, proxy +0x30, turn member +0x754, push member +0x7e8
+EC: controller vtable 0x08ebb544, gate +0x2c, proxy +0x30, turn member +0x7c8, push member +0x748
+searched 34930688 bytes in 85 mappings, 0 not readable
+controller 0 (EC) at 0x0924418c, proxy 0x09de8fd8, gate 3, knob -32768, push 3
+controller 1 (CCS) at 0x09244348, proxy 0x09dd3a48, gate 3, knob -32768, push 0
+  1: turn from 1 to 29 handle 79 pos 32768 ack 3 group 30 over 0; button from 1 to 29 handle 87 state 0 tilt 0 group 29 mask 0
+  1: range start 32767, positions 0
+controller 0: muted
+controller 1: muted
+2 knob changes before the menu was shown: not used
+controller 0: knob -32768, push 3
+controller 1: knob -32768, push 0
+  1: turn from 1 to 29 handle 79 pos 32768 ack 3 group 30 over 0; button from 1 to 29 handle 87 state 0 tilt 0 group 29 mask 0
+logs: state 2, files 0
+controller 1: knob -32768, push 1: pressed
+  1: turn from 1 to 29 handle 79 pos 32768 ack 3 group 30 over 0; button from 1 to 29 handle 98 state 1 tilt 0 group 30 mask 1
+chosen: Install CarPlay
+choice: cpl
+progress:  0 Starting
+progress: CARPLAY 0 
+progress: CARPLAY 5 SAVING LOGS
+progress: CARPLAY 15 PATCHING DSP
+progress: CARPLAY 50 COPYING FILES
+progress: CARPLAY 70 SETTINGS
+progress: CARPLAY 80 INSTALLING PLUGIN
+progress: CARPLAY 95 READING CIC INFO
+progress: CARPLAY 100 CARPLAY INSTALLED
+progress:  100 DONE - RESTARTING CIC
